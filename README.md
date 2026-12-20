@@ -3,5 +3,5 @@
 Estudante de programação, praticando algoritmos e estruturas de dados.
 
 - **Linguagens:** C# · Python
-- **Estudando:** lógica de programação e estruturas de dados
+- **Banco de dados:** conhecimentos em PostgreSQL
 - **Projeto:** [Editor de Grafos](https://github.com/devgustavonegro/editor-de-grafos), com undo feito sobre uma pilha
