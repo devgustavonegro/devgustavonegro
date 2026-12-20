@@ -1,5 +1,3 @@
-## `~ $ whoami`
-
 **Gustavo Negro** · Estudante de programação, praticando algoritmos e estruturas de dados.
 
 - **Linguagens:** C# · Python
