@@ -1,7 +1,7 @@
 **Gustavo Negro** · Estudante de programação, praticando algoritmos e estruturas de dados.
 
 - **Linguagens:** C# · Python
-- **Banco de dados:** conhecimentos em PostgreSQL
+- **Banco de dados:** PostgreSQL · SQL
 - **Projeto:** [Editor de Grafos](https://github.com/devgustavonegro/editor-de-grafos), com undo feito sobre uma pilha
 
 <p>
