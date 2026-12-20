@@ -11,11 +11,6 @@
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=devgustavonegro&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Estatísticas do GitHub">
-  <img src="https://streak-stats.demolab.com?user=devgustavonegro&theme=github-dark-blue&hide_border=true" height="165" alt="Sequência de contribuições">
-</p>
-
-<p>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgustavonegro&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Linguagens mais usadas">
 </p>
 
